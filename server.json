@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.realarmaansidhu/xpilot-mcp",
   "title": "XPilot by Realize Labs",
-  "description": "Zero-key anti-slop X copilot by Realize Labs (22 tools: live fact-check, search, Power Mode).",
-  "version": "1.3.0",
+  "description": "Zero-key X copilot by Realize Labs (27 tools: trends, odds, fact-check, GitHub, visuals).",
+  "version": "1.4.0",
   "websiteUrl": "https://www.tryxpilot.com/docs",
   "icons": [
     {

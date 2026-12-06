@@ -1,6 +1,6 @@
 ---
 name: xpilot
-description: Use XPilot by Realize Labs (https://www.tryxpilot.com) to grow on X (Twitter) with zero API keys, built-in live web search & fact-checking, unconstrained Power Mode custom prompts, and zero AI slop. Trigger whenever the user asks to draft X replies or quote tweets, fact-check a draft post, research live web/news topics for X, repurpose an article/blog/GitHub URL into X posts or threads, set a custom system prompt/target audience, scan watched X accounts, clone a writing voice (Voice DNA), check or humanize AI slop, brainstorm post/thread ideas, compose standalone posts or threads, manage their XPilot queue, or inspect X growth analytics.
+description: Use XPilot by Realize Labs (https://www.tryxpilot.com) to grow on X (Twitter) with zero API keys, live breakout trends & Polymarket prediction odds, live stock/crypto quotes, live web search & fact-checking, GitHub Build-in-Public launches, X account audits, visual memes & 1200x675 share cards, unconstrained Power Mode custom prompts, and zero AI slop. Trigger whenever the user asks to draft X replies or quote tweets, ride breaking trends or markets/odds, fact-check a draft post, research live web/news topics for X, repurpose an article/blog/YouTube/GitHub URL into X posts or threads, audit any public X account, generate a meme or share card, set a custom system prompt/target audience, scan watched X accounts, clone Voice DNA, check AI slop, compose posts/threads, manage their XPilot queue, or inspect X analytics.
 ---
 
 # XPilot by Realize Labs (Agent Skill)
@@ -53,8 +53,16 @@ Ensure the `xpilot` MCP server is connected in your client:
 3. **Repurpose any public URL:** Call `xpilot_repurpose_url(url="...", mode="posts"|"thread", custom_instructions?="...")` to convert blogs, Substack posts, papers, or GitHub repos into grounded X drafts.
 4. **Power Mode Custom Prompting:** Never box advanced users into presets. Save freeform `audience`, `cadence`, `goal`, `avoid`, and `system_prompt` via `xpilot_update_voice_and_watchlist`, or pass one-off `custom_instructions` per call.
 
-## Complete Tool Map (22 Tools)
+### 6. Live Pulse, Markets/Odds, GitHub Launches, X Account Audits & Visual Cards (Zero Keys)
+1. **Ride live breakout trends:** Call `xpilot_get_trending_pulse(country="...", generate_drafts=true)` to pull Google Trends, Product Hunt, Hacker News, GitHub Trending, Polymarket odds, and Wikipedia spikes with ready-to-post Trend-Jack takes.
+2. **Markets & Prediction Odds:** Call `xpilot_market_pulse(tickers=["NVDA","BTC"], prediction_query="Fed", generate_takes=true)` for live Yahoo Finance + CoinGecko + Polymarket data-backed X posts.
+3. **GitHub Build-in-Public:** Call `xpilot_github_launch(repo="owner/repo", mode="posts"|"thread")` to turn real commits, releases, and stars into authentic dev launch threads.
+4. **Creator / Competitor Audit:** Call `xpilot_audit_x_account(handle="@...")` to audit any public X account's hook patterns, Human Score, and content gaps.
+5. **Visual Memes & 1200x675 Share Cards:** Call `xpilot_create_meme_or_card(kind="both", text="...", theme="obsidian")` to produce attachable visual PNG assets.
+
+## Complete Tool Map (27 Tools)
 - **Guide, Account & Power Mode:** `xpilot_get_agent_guide`, `xpilot_get_account`, `xpilot_update_voice_and_watchlist`, `xpilot_clone_voice_dna`, `xpilot_toggle_radar`
+- **Live Pulse, Markets, GitHub, Audit & Visuals:** `xpilot_get_trending_pulse`, `xpilot_market_pulse`, `xpilot_github_launch`, `xpilot_audit_x_account`, `xpilot_create_meme_or_card`
 - **Live Web Search, Fact-Check & URL Repurposing:** `xpilot_fact_check`, `xpilot_web_research`, `xpilot_repurpose_url`
 - **Replies & Queue:** `xpilot_draft_replies`, `xpilot_scan_radar`, `xpilot_list_queue`, `xpilot_rewrite_draft`, `xpilot_manage_queue_draft`
 - **Posts, Threads & Anti-Slop:** `xpilot_suggest_ideas`, `xpilot_suggest_targets`, `xpilot_compose_post`, `xpilot_compose_thread`, `xpilot_save_or_schedule_thread`, `xpilot_list_post_drafts`, `xpilot_check_ai_slop`, `xpilot_save_or_publish_draft`

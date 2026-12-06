@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official AI Agent plugins, skills, and remote MCP connectors by Realize Labs (founded by Armaan Sidhu).",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "xpilot",
       "source": "./",
-      "description": "Zero-key, anti-slop Human-in-the-Loop AI growth copilot for X (Twitter) with 22 MCP tools (live fact-checking, web search, URL repurposing, Power Mode custom prompts), Voice DNA cloning, and global radar.",
-      "version": "1.3.0",
+      "description": "Zero-key, anti-slop Human-in-the-Loop AI growth copilot for X (Twitter) with 27 MCP tools (live trends, markets & Polymarket odds, fact-checking, GitHub launches, X account audits, visual share cards, Power Mode custom prompts), Voice DNA cloning, and global radar.",
+      "version": "1.4.0",
       "author": {
         "name": "Armaan Sidhu (Realize Labs)"
       },
