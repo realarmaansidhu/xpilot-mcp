@@ -1,5 +1,7 @@
 # XPilot by Realize Labs (Remote MCP Server & Agent Skill)
 
+[![mcptry](https://mcptry.com/badge/io.github.realarmaansidhu/xpilot-mcp)](https://mcptry.com/servers/io.github.realarmaansidhu/xpilot-mcp)
+
 Connect **Claude Code, Claude Desktop, Claude.ai, OpenCode, OpenAI Codex CLI, Cursor, Windsurf, or Antigravity** directly to [XPilot by Realize Labs](https://www.tryxpilot.com) (founded by [Armaan Sidhu](https://realarmaansidhu.com/)).
 
 Zero external LLM API keys. Zero X Developer Portal keys. 100% Human-in-the-Loop and 2026 X Terms of Service compliant.
