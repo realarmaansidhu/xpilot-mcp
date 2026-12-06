@@ -3,8 +3,15 @@
   "name": "io.github.realarmaansidhu/xpilot-mcp",
   "title": "XPilot by Realize Labs",
   "description": "Zero-key anti-slop Human-in-the-Loop AI growth copilot for X (Twitter) by Realize Labs (19 tools).",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://www.tryxpilot.com/docs",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/realarmaansidhu/xpilot-mcp/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/realarmaansidhu/xpilot-mcp",
     "source": "github"
