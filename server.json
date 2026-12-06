@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.tryxpilot/xpilot-mcp",
+  "title": "XPilot by Realize Labs",
+  "description": "Zero-key, anti-slop Human-in-the-Loop AI growth copilot for X (Twitter). 19 MCP tools, 3 native resources, 4 workflow prompts, and agents.md for drafting 4 human reply angles, cloning Voice DNA, scanning target accounts, architecting scheduled threads, checking AI slop, and reading analytics directly from Claude, OpenCode, Cursor, or Codex.",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.tryxpilot.com/docs",
+  "agentsGuideUrl": "https://www.tryxpilot.com/agents.md",
+  "skillUrl": "https://www.tryxpilot.com/skill.md",
+  "repository": {
+    "url": "https://github.com/realarmaansidhu/xpilot-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.tryxpilot.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer xp_live_... token generated at https://www.tryxpilot.com/docs (or omit to use automatic OAuth 2.1 browser sign-in)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "publisher": {
+    "name": "Realize Labs",
+    "founder": "Armaan Sidhu",
+    "url": "https://www.tryxpilot.com/about"
+  }
+}
