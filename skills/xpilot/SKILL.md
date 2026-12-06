@@ -1,6 +1,6 @@
 ---
 name: xpilot
-description: Use XPilot by Realize Labs (https://www.tryxpilot.com) to grow on X (Twitter) with zero API keys, live breakout trends & Polymarket prediction odds, live stock/crypto quotes, live web search & fact-checking, GitHub Build-in-Public launches, X account audits, visual memes & 1200x675 share cards, unconstrained Power Mode custom prompts, and zero AI slop. Trigger whenever the user asks to draft X replies or quote tweets, ride breaking trends or markets/odds, fact-check a draft post, research live web/news topics for X, repurpose an article/blog/YouTube/GitHub URL into X posts or threads, audit any public X account, generate a meme or share card, set a custom system prompt/target audience, scan watched X accounts, clone Voice DNA, check AI slop, compose posts/threads, manage their XPilot queue, or inspect X analytics.
+description: Use XPilot by Realize Labs (https://www.tryxpilot.com) as a full zero-key X Management OS: saved custom prompt libraries, scheduled 24/7 autopilot prep missions with advanced X search queries (min_saves, min_faves, -filter:replies) queueing Replies + Quote Posts + Original Posts, live breakout trends & Polymarket odds, live stock/crypto quotes, live web search & fact-checking, GitHub Build-in-Public launches, X account audits, visual memes & 1200x675 share cards, Power Mode custom prompts, and zero AI slop. Trigger whenever the user asks to save/switch reusable prompts, schedule daily X discovery & queue prep runs, search X posts by engagement filters, draft replies/quote tweets/posts/threads, ride breaking trends or markets/odds, fact-check a draft, repurpose a URL, audit an X account, create memes or share cards, clone Voice DNA, or inspect X analytics.
 ---
 
 # XPilot by Realize Labs (Agent Skill)
@@ -60,7 +60,14 @@ Ensure the `xpilot` MCP server is connected in your client:
 4. **Creator / Competitor Audit:** Call `xpilot_audit_x_account(handle="@...")` to audit any public X account's hook patterns, Human Score, and content gaps.
 5. **Visual Memes & 1200x675 Share Cards:** Call `xpilot_create_meme_or_card(kind="both", text="...", theme="obsidian")` to produce attachable visual PNG assets.
 
-## Complete Tool Map (27 Tools)
+### 7. Saved Prompt Library & Scheduled Autopilot Prep Missions (Free Tier Unlocked)
+1. **Save multiple reusable prompts:** Call `xpilot_save_prompt(name="...", system_prompt="...", audience="...", cadence="...", goal="...", avoid="...", activate_now?=true)` to store up to 25 specialized prompts across niches or formats, and call `xpilot_list_prompts` to browse them.
+2. **Search live X posts with fine-grained operators:** Call `xpilot_run_mission_now(preview_only=true, search_query="AI agents min_saves:1000 -filter:replies lang:en", target_handles=["karpathy"])` to discover high-signal X posts with real likes, saves (bookmarks), retweets, and views.
+3. **Arm 24/7 scheduled queue prep:** Call `xpilot_save_mission(name="...", search_query="...", target_handles=[...], prompt_template_id="...", reply_count=3, quote_count=2, post_count=1, schedule_times=["08:30","17:30"], timezone="America/Toronto")` so Replies, Quote Posts, and Original Posts are automatically prepped and waiting in the queue for 1-click posting.
+4. **Run any mission on demand:** Call `xpilot_run_mission_now(mission_id="...")` to immediately generate and queue Replies, Quote Posts, and Original Posts.
+
+## Complete Tool Map (32 Tools)
+- **Saved Prompts & Scheduled Missions:** `xpilot_list_prompts`, `xpilot_save_prompt`, `xpilot_list_missions`, `xpilot_save_mission`, `xpilot_run_mission_now`
 - **Guide, Account & Power Mode:** `xpilot_get_agent_guide`, `xpilot_get_account`, `xpilot_update_voice_and_watchlist`, `xpilot_clone_voice_dna`, `xpilot_toggle_radar`
 - **Live Pulse, Markets, GitHub, Audit & Visuals:** `xpilot_get_trending_pulse`, `xpilot_market_pulse`, `xpilot_github_launch`, `xpilot_audit_x_account`, `xpilot_create_meme_or_card`
 - **Live Web Search, Fact-Check & URL Repurposing:** `xpilot_fact_check`, `xpilot_web_research`, `xpilot_repurpose_url`

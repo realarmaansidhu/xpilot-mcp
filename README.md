@@ -19,7 +19,7 @@ npx skills add realarmaansidhu/xpilot-mcp
 
 Or review full client setup guides (including personal revocable Bearer tokens and automatic OAuth 2.1 browser sign-in) at [tryxpilot.com/docs](https://www.tryxpilot.com/docs).
 
-## Connect the Hosted Remote MCP Server (27 Tools, 3 Resources, 6 Prompts)
+## Connect the Hosted Remote MCP Server (32 Tools, 4 Resources, 7 Prompts)
 
 ```bash
 # Claude Code Plugin Marketplace (installs BOTH the Skill + Remote MCP Server)
@@ -34,8 +34,9 @@ opencode mcp add xpilot --url https://www.tryxpilot.com/api/mcp
 opencode mcp auth xpilot
 ```
 
-## Available MCP Tools (27)
+## Available MCP Tools (32)
 
+- **Saved Prompts & Scheduled Missions:** `xpilot_list_prompts`, `xpilot_save_prompt`, `xpilot_list_missions`, `xpilot_save_mission`, `xpilot_run_mission_now`
 - **Guide, Account & Power Mode:** `xpilot_get_agent_guide`, `xpilot_get_account`, `xpilot_update_voice_and_watchlist`, `xpilot_clone_voice_dna`, `xpilot_toggle_radar`
 - **Live Pulse, Markets, GitHub, Audit & Visuals:** `xpilot_get_trending_pulse`, `xpilot_market_pulse`, `xpilot_github_launch`, `xpilot_audit_x_account`, `xpilot_create_meme_or_card`
 - **Live Web Search, Fact-Check & URL Repurposing:** `xpilot_fact_check`, `xpilot_web_research`, `xpilot_repurpose_url`

@@ -1,8 +1,8 @@
 {
   "name": "xpilot",
   "displayName": "XPilot by Realize Labs",
-  "version": "1.4.0",
-  "description": "Zero-key, anti-slop Human-in-the-Loop AI growth copilot for X (Twitter) by Realize Labs. Includes the hosted Remote MCP server (27 zero-key tools: live trends, markets & Polymarket odds, fact-checking, web research, GitHub launches, X account audits, visual memes & share cards, Power Mode custom prompts) and the XPilot Agent Skill.",
+  "version": "1.5.0",
+  "description": "Zero-key, anti-slop Human-in-the-Loop X Management OS by Realize Labs. Includes the hosted Remote MCP server (32 zero-key tools: saved custom prompts, scheduled autopilot prep missions, X query discovery, live trends, markets & Polymarket odds, fact-checking, web research, GitHub launches, X account audits, visual memes & share cards, Power Mode) and the XPilot Agent Skill.",
   "author": {
     "name": "Armaan Sidhu (Realize Labs)",
     "url": "https://realarmaansidhu.com/"
