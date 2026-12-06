@@ -1,6 +1,6 @@
 ---
 name: xpilot
-description: Use XPilot by Realize Labs (https://www.tryxpilot.com) to grow on X (Twitter) with zero API keys and zero AI slop. Trigger whenever the user asks to draft X replies or quote tweets, scan watched X accounts, clone a writing voice (Voice DNA), check or humanize AI slop, brainstorm post/thread ideas, compose standalone posts or threads, manage their XPilot queue, or inspect X growth analytics.
+description: Use XPilot by Realize Labs (https://www.tryxpilot.com) to grow on X (Twitter) with zero API keys, built-in live web search & fact-checking, unconstrained Power Mode custom prompts, and zero AI slop. Trigger whenever the user asks to draft X replies or quote tweets, fact-check a draft post, research live web/news topics for X, repurpose an article/blog/GitHub URL into X posts or threads, set a custom system prompt/target audience, scan watched X accounts, clone a writing voice (Voice DNA), check or humanize AI slop, brainstorm post/thread ideas, compose standalone posts or threads, manage their XPilot queue, or inspect X growth analytics.
 ---
 
 # XPilot by Realize Labs (Agent Skill)
@@ -47,8 +47,15 @@ Ensure the `xpilot` MCP server is connected in your client:
 2. Audit Post 1 with `xpilot_check_ai_slop` if needed.
 3. Ask whether to save as a draft, schedule for a UTC timestamp, or publish via `xpilot_save_or_schedule_thread`.
 
-## Complete Tool Map (19 Tools)
-- **Guide & Account:** `xpilot_get_agent_guide`, `xpilot_get_account`, `xpilot_update_voice_and_watchlist`, `xpilot_clone_voice_dna`, `xpilot_toggle_radar`
+### 5. Fact-Check Before Posting, Live Web Research & URL Repurposing (Built-In, Zero Keys)
+1. **Fact-check claims before posting:** Call `xpilot_fact_check(draft_text="...", reference_url?="...")` whenever a draft contains numbers, dates, benchmarks, or news claims. Present the verdict, citations, and `corrected_draft` with its `x_intent_url`.
+2. **Research live web & news:** Call `xpilot_web_research(query="...")` to pull current facts and X hooks, or pass `use_web_research: true` directly to `xpilot_compose_post`, `xpilot_compose_thread`, or `xpilot_draft_replies`.
+3. **Repurpose any public URL:** Call `xpilot_repurpose_url(url="...", mode="posts"|"thread", custom_instructions?="...")` to convert blogs, Substack posts, papers, or GitHub repos into grounded X drafts.
+4. **Power Mode Custom Prompting:** Never box advanced users into presets. Save freeform `audience`, `cadence`, `goal`, `avoid`, and `system_prompt` via `xpilot_update_voice_and_watchlist`, or pass one-off `custom_instructions` per call.
+
+## Complete Tool Map (22 Tools)
+- **Guide, Account & Power Mode:** `xpilot_get_agent_guide`, `xpilot_get_account`, `xpilot_update_voice_and_watchlist`, `xpilot_clone_voice_dna`, `xpilot_toggle_radar`
+- **Live Web Search, Fact-Check & URL Repurposing:** `xpilot_fact_check`, `xpilot_web_research`, `xpilot_repurpose_url`
 - **Replies & Queue:** `xpilot_draft_replies`, `xpilot_scan_radar`, `xpilot_list_queue`, `xpilot_rewrite_draft`, `xpilot_manage_queue_draft`
 - **Posts, Threads & Anti-Slop:** `xpilot_suggest_ideas`, `xpilot_suggest_targets`, `xpilot_compose_post`, `xpilot_compose_thread`, `xpilot_save_or_schedule_thread`, `xpilot_list_post_drafts`, `xpilot_check_ai_slop`, `xpilot_save_or_publish_draft`
 - **Analytics:** `xpilot_get_analytics`
