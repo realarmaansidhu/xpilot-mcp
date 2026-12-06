@@ -1,5 +1,6 @@
 {
   "name": "xpilot",
+  "displayName": "XPilot by Realize Labs",
   "version": "1.1.0",
   "description": "Zero-key, anti-slop Human-in-the-Loop AI growth copilot for X (Twitter) by Realize Labs. Includes the hosted Remote MCP server (19 tools) and the XPilot Agent Skill.",
   "author": {
@@ -7,7 +8,10 @@
     "url": "https://realarmaansidhu.com/"
   },
   "homepage": "https://www.tryxpilot.com/docs",
+  "documentationUrl": "https://www.tryxpilot.com/docs",
+  "supportUrl": "https://www.tryxpilot.com/about",
   "privacyPolicyUrl": "https://www.tryxpilot.com/privacy",
+  "termsOfServiceUrl": "https://www.tryxpilot.com/terms",
   "repository": "https://github.com/realarmaansidhu/xpilot-mcp",
   "license": "MIT",
   "keywords": ["x", "twitter", "mcp", "social-media", "anti-slop", "realize-labs", "xpilot"],
